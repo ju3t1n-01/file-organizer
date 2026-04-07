@@ -23,8 +23,8 @@ program
       const results = await organizeFiles(options.directory, config, options.dryRun);
       
       console.log(chalk.green('\n✅ Organization complete!'));
-      console.log(chalk.cyan(\Files moved: \\));
-      console.log(chalk.cyan(\Errors: \\));
+      console.log(chalk.cyan(`Files moved: ${results.moved}`));
+      console.log(chalk.cyan(`Errors: ${results.errors}`));
     } catch (error) {
       console.error(chalk.red('❌ Error:'), error);
       process.exit(1);
