@@ -1,0 +1,46 @@
+﻿{
+  "name": "file-organizer",
+  "version": "1.0.0",
+  "description": "Automatic file organization CLI tool to arrange messy files intelligently",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "file-organizer": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write src",
+    "test": "jest"
+  },
+  "keywords": [
+    "file",
+    "organization",
+    "cli",
+    "automation",
+    "sorting"
+  ],
+  "author": "ju3t1n-01",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "ora": "^8.0.1",
+    "inquirer": "^8.2.6",
+    "fs-extra": "^11.2.0",
+    "glob": "^10.3.10"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/fs-extra": "^11.0.4",
+    "typescript": "^5.3.3",
+    "eslint": "^8.56.0",
+    "@typescript-eslint/eslint-plugin": "^6.14.0",
+    "@typescript-eslint/parser": "^6.14.0",
+    "prettier": "^3.1.0",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.8"
+  }
+}
